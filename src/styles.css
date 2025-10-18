@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    padding: 20px;
+}
+
+.container {
+    max-width: full-width;
+    margin: auto;
+    background: rgb(36, 28, 28);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+.comment {
+    border-left: 2px solid #ddd;
+    padding-left: 10px;
+    margin: 10px 0;
+}
+
+.comment-header {
+    font-size: 0.9em;
+    color: #555;
+}
+
+.comment-actions button {
+    margin-right: 5px;
+    background: none;
+    border: none;
+    color: #0077cc;
+    cursor: pointer;
+}
+
+.comment-form textarea {
+    width: 100%;
+    height: 60px;
+    margin-bottom: 5px;
+    resize: none;
+}
+
+.comment-form button {
+    padding: 6px 12px;
+    background-color: #0077cc;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.auth-container {
+    max-width: 400px;
+    margin: 50px auto;
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 0 5px #ccc;
+}
+
+.auth-container input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
